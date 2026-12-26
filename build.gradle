@@ -33,6 +33,7 @@ dependencies {
     testImplementation libs.assertj.core
     testImplementation libs.assertj.json.unit
     testRuntimeOnly libs.junit.engine
+    testRuntimeOnly libs.junit.launcher
 }
 
 tasks.named('test') {
